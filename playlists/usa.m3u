@@ -203,6 +203,12 @@ https://d3s3a5c7f101eb.cloudfront.net/playlist.m3u8
 https://jmp2.uk/plu-60d3574e97f10800078455de.m3u8
 #EXTINF:-1 tvg-id="650af01da1217e00091a90ce" tvg-logo="https://images.pluto.tv/channels/650af01da1217e00091a90ce/colorLogoPNG.png" group-title="USA | 24/7 Channels",Doctor Who Christmas 🇪🇸
 https://jmp2.uk/plu-650af01da1217e00091a90ce.m3u8
+#EXTINF:-1 tvg-id="678f96d6f5c74bff95c4abba" tvg-logo="https://images.pluto.tv/channels/678f96d6f5c74bff95c4abba/colorLogoPNG_1793008614974.png" group-title="USA | 24/7 Channels",Doctor Who Christmas 🇩🇰
+https://jmp2.uk/plu-678f96d6f5c74bff95c4abba.m3u8
+#EXTINF:-1 tvg-id="678f9860b83355184cc6d85e" tvg-logo="https://images.pluto.tv/channels/678f9860b83355184cc6d85e/colorLogoPNG_1793008755149.png" group-title="USA | 24/7 Channels",Doctor Who Christmas 🇸🇪
+https://jmp2.uk/plu-678f9860b83355184cc6d85e.m3u8
+#EXTINF:-1 tvg-id="678f97bc5225b515b49d99c6" tvg-logo="https://images.pluto.tv/channels/678f97bc5225b515b49d99c6/colorLogoPNG_1793008688989.png" group-title="USA | 24/7 Channels",Doctor Who Christmas 🇳🇴
+https://jmp2.uk/plu-678f97bc5225b515b49d99c6.m3u8
 #EXTINF:-1 tvg-id="4b11b827-2921-4bf1-a196-4755fc9be65c" tvg-logo="" group-title="USA | 24/7 Channels",The X-Files
 https://jmp2.uk/plu-6913e381b6bf26bb6e798c13.m3u8
 #EXTINF:-1 tvg-id="US52000010Y" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US52000010Y_20260421T141805SQUARE.png" group-title="USA | 24/7 Channels",StarTalk

@@ -16,6 +16,30 @@
     "source": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_es.m3u"
   },
   {
+    "tvg_id": "678f96d6f5c74bff95c4abba",
+    "group": "USA | 24/7 Channels",
+    "name": "Doctor Who Christmas 🇩🇰",
+    "logo": "https://images.pluto.tv/channels/678f96d6f5c74bff95c4abba/colorLogoPNG_1793008614974.png",
+    "url": "https://jmp2.uk/plu-678f96d6f5c74bff95c4abba.m3u8",
+    "source": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_dk.m3u"
+  },
+  {
+    "tvg_id": "678f9860b83355184cc6d85e",
+    "group": "USA | 24/7 Channels",
+    "name": "Doctor Who Christmas 🇸🇪",
+    "logo": "https://images.pluto.tv/channels/678f9860b83355184cc6d85e/colorLogoPNG_1793008755149.png",
+    "url": "https://jmp2.uk/plu-678f9860b83355184cc6d85e.m3u8",
+    "source": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_se.m3u"
+  },
+  {
+    "tvg_id": "678f97bc5225b515b49d99c6",
+    "group": "USA | 24/7 Channels",
+    "name": "Doctor Who Christmas 🇳🇴",
+    "logo": "https://images.pluto.tv/channels/678f97bc5225b515b49d99c6/colorLogoPNG_1793008688989.png",
+    "url": "https://jmp2.uk/plu-678f97bc5225b515b49d99c6.m3u8",
+    "source": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_no.m3u"
+  },
+  {
     "tvg_id": "4b11b827-2921-4bf1-a196-4755fc9be65c",
     "group": "USA | 24/7 Channels",
     "name": "The X-Files",
