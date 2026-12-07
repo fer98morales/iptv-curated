@@ -8,6 +8,14 @@
     "source": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_es.m3u"
   },
   {
+    "tvg_id": "650af01da1217e00091a90ce",
+    "group": "USA | 24/7 Channels",
+    "name": "Doctor Who Christmas 🇪🇸",
+    "logo": "https://images.pluto.tv/channels/650af01da1217e00091a90ce/colorLogoPNG.png",
+    "url": "https://jmp2.uk/plu-650af01da1217e00091a90ce.m3u8",
+    "source": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_es.m3u"
+  },
+  {
     "tvg_id": "4b11b827-2921-4bf1-a196-4755fc9be65c",
     "group": "USA | 24/7 Channels",
     "name": "The X-Files",
