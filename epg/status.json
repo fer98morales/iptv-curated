@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-31T22:51:12.468662+00:00",
+  "generated_at": "2027-01-01T13:57:05.956423+00:00",
   "playlists": {
     "mexico": {
       "total_channels": 48,
-      "channels_with_programmes": 19,
-      "channels_with_current_programme": 19,
-      "programmes": 626,
+      "channels_with_programmes": 18,
+      "channels_with_current_programme": 18,
+      "programmes": 773,
       "covered": [
         "MilenioTelevision.mx@SD",
         "EstrellaNews.us@SD",
@@ -18,7 +18,6 @@
         "TUDN.mx@SD",
         "AXNLatinAmerica.us@Mexico",
         "CineLatino.mx@SD",
-        "GoldenPremier.mx@SD",
         "bitMe.mx@SD",
         "ComedyCentralLatinAmerica.us@Panregional",
         "EstrellaGames.us@SD",
@@ -45,6 +44,7 @@
         "UAATV.mx@SD",
         "AztecaDeportesNetwork.mx@SD",
         "TVCuatro43.mx@SD",
+        "GoldenPremier.mx@SD",
         "MyTimeMovieNetwork.mx@SD",
         "PopcornCentral.mx@SD",
         "ELatinAmerica.us@Mexico",
@@ -64,7 +64,7 @@
       "total_channels": 108,
       "channels_with_programmes": 83,
       "channels_with_current_programme": 83,
-      "programmes": 2941,
+      "programmes": 3035,
       "covered": [
         "ABC.us@East",
         "CBS.us@East",
@@ -183,7 +183,7 @@
       "total_channels": 38,
       "channels_with_programmes": 25,
       "channels_with_current_programme": 25,
-      "programmes": 646,
+      "programmes": 689,
       "covered": [
         "beINSPORTSXTRA.us@SD",
         "CBSSportsHQ.us@SD",
