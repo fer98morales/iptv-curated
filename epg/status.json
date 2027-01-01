@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-01T13:57:05.956423+00:00",
+  "generated_at": "2027-01-01T22:53:11.325018+00:00",
   "playlists": {
     "mexico": {
       "total_channels": 48,
       "channels_with_programmes": 18,
       "channels_with_current_programme": 18,
-      "programmes": 773,
+      "programmes": 614,
       "covered": [
         "MilenioTelevision.mx@SD",
         "EstrellaNews.us@SD",
@@ -64,7 +64,7 @@
       "total_channels": 108,
       "channels_with_programmes": 83,
       "channels_with_current_programme": 83,
-      "programmes": 3035,
+      "programmes": 2888,
       "covered": [
         "ABC.us@East",
         "CBS.us@East",
@@ -183,7 +183,7 @@
       "total_channels": 38,
       "channels_with_programmes": 25,
       "channels_with_current_programme": 25,
-      "programmes": 689,
+      "programmes": 617,
       "covered": [
         "beINSPORTSXTRA.us@SD",
         "CBSSportsHQ.us@SD",
